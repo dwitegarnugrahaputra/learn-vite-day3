@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Vite</title>
+    <style>
+        @import url("style.css");
+    </style>
+</head>
+<body>
+    <h1>Hello Vite!</h1>
+    <h2>aku iwak lele gede banget</h2>
+    <script type="module">
+        import {sayHello} from "./say_hello.js";
+        import {sayGoodbye} from "./say_goodbye.ts";
+        import{v4} from "uuid";
+
+        sayHello('Tegar');
+        sayGoodbye('rona');
+        console.info(v4());  
+    </script> 
+        
+</body>
+</html>
